@@ -4,7 +4,30 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="46e3bfb4-c30a-4594-adf4-f7051a04dc83" name="Changes" comment="" />
+    <list default="true" id="46e3bfb4-c30a-4594-adf4-f7051a04dc83" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/EventsAddController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/EventsModifyController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/EventsRemoveController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/VisitorsAddController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/VisitorsModifyController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/VisitorsRemoveController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/VisitorsStaticController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/HelloController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/HelloController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/Latogatokozpont.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/Latogatokozpont.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/contact.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/contact.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/events-add.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/events-add.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/events-modify.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/events-modify.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/events-remove.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/events-remove.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/hello-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/hello-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/operating-instructions.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/operating-instructions.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-add.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-add.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-modify.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-modify.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-remove.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-remove.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-statistic.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-statistic.fxml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,22 +38,41 @@
       <list>
         <option value="Interface" />
         <option value="FxmlFile" />
+        <option value="Class" />
       </list>
     </option>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 5
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="2rycJZutG4V21MrQwCqO7ikADdb" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.HelloApplication.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true"
   }
 }]]></component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
