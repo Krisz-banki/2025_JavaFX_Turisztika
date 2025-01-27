@@ -5,13 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="46e3bfb4-c30a-4594-adf4-f7051a04dc83" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/VisitorsStaticController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/latogatokozpont/VisitorsStatisticController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-add.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-add.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-modify.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-modify.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-remove.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-remove.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-statistic.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/visitors-statistic.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/events-remove.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/latogatokozpont/events-remove.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
