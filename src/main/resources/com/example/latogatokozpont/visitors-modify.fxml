@@ -1,20 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.layout.VBox?>
 <?import javafx.scene.control.Button?>
-<?import javafx.scene.control.TextField?>
 <?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
 
-<VBox spacing="20" alignment="CENTER" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.latogatokozpont.VisitorsModifyController">
+<VBox alignment="CENTER" spacing="20" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.latogatokozpont.VisitorsModifyController">
     <children>
-        <Label text="Látogató módosítása" style="-fx-font-size: 20; -fx-font-weight: bold;" />
-        <Label text="Válassz egy látogatót" style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" />
-        <ComboBox fx:id="visitorComboBox" promptText="Válassz egy látogatót" maxWidth="300" />
-        <Label text="Új név" style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" />
-        <TextField fx:id="newNameField" promptText="Add meg az új nevet" maxWidth="300" />
-        <Label text="Új nemzetiség" style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" />
-        <TextField fx:id="newNationalityField" promptText="Add meg az új nemzetiséget" maxWidth="300" />
-        <Button fx:id="modifyButton" text="Módosítás" style="-fx-background-color: blue; -fx-text-fill: white; -fx-padding: 10 40;" />
+        <Label style="-fx-font-size: 20; -fx-font-weight: bold;" text="Látogató módosítása" />
+      <Label fx:id="errorMessage" layoutX="49.0" layoutY="60.0" style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" textFill="RED" />
+        <Label style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" text="Válassz egy látogatót" />
+        <ComboBox fx:id="visitor" maxWidth="300" onAction="#loadData" promptText="Válassz egy látogatót" />
+        <Label style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" text="Név" />
+        <TextField fx:id="visitorName" maxWidth="300" promptText="Add meg az új nevet" />
+        <Label style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" text="Nemzetiség" />
+        <TextField fx:id="visitorNationality" maxWidth="300" promptText="Add meg az új nemzetiséget" />
+      <Label layoutX="49.0" layoutY="97.0" style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" text="Esemény" />
+      <ComboBox fx:id="event" layoutX="10.0" layoutY="134.0" maxWidth="300" promptText="Válassz egy eseményt" />
+      <Label layoutX="84.0" layoutY="343.0" style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" text="Jegytípus" />
+      <ComboBox fx:id="ticketType" layoutX="10.0" layoutY="380.0" maxWidth="300" promptText="Válassz egy jegytípust" />
+        <Button onAction="#visitorModify" style="-fx-background-color: blue; -fx-text-fill: white; -fx-padding: 10 40;" text="Módosítás" />
     </children>
 </VBox>

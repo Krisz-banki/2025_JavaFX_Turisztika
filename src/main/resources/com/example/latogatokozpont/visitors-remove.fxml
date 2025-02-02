@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.layout.VBox?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
 
-<VBox spacing="20" alignment="CENTER" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.latogatokozpont.VisitorsRemoveController">
+<VBox alignment="CENTER" spacing="20" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.latogatokozpont.VisitorsRemoveController">
     <children>
-        <Label text="Látogató törlése" style="-fx-font-size: 20; -fx-font-weight: bold;" />
-        <Label text="Név" style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" />
-        <ComboBox fx:id="visitorComboBox" promptText="Válassz egy látogatót" maxWidth="300" />
-        <Button fx:id="removeButton" text="Törlés" style="-fx-background-color: red; -fx-text-fill: white; -fx-padding: 10 40;" />
+        <Label style="-fx-font-size: 20; -fx-font-weight: bold;" text="Látogató törlése" />
+      <Label fx:id="errorMessage" layoutX="76.0" layoutY="60.0" style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" />
+        <Label style="-fx-font-weight: bold; -fx-alignment: BASELINE_LEFT;" text="Név" />
+        <ComboBox fx:id="visitor" maxWidth="300" promptText="Válassz egy látogatót" />
+        <Button onAction="#visitorRemove" style="-fx-background-color: red; -fx-text-fill: white; -fx-padding: 10 40;" text="Törlés" />
     </children>
 </VBox>

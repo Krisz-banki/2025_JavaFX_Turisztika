@@ -5,12 +5,13 @@
 <?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.DatePicker?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.latogatokozpont.EventsModifyController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.latogatokozpont.EventsModifyController">
     <children>
         <VBox prefHeight="400.0" prefWidth="600.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
@@ -26,13 +27,18 @@
                   <Insets top="20.0" />
                </VBox.margin>
             </HBox>
+            <HBox alignment="CENTER" layoutX="10.0" layoutY="88.0" prefHeight="41.0" prefWidth="600.0">
+               <children>
+                  <Label fx:id="errorMessage" textFill="RED" />
+               </children>
+            </HBox>
             <HBox alignment="CENTER" prefHeight="41.0" prefWidth="600.0">
                <VBox.margin>
                   <Insets top="20.0" />
                </VBox.margin>
                <children>
                   <Label text="Téma:" />
-                  <ComboBox prefWidth="150.0">
+                  <ComboBox fx:id="event" onAction="#eventSelected" prefWidth="150.0">
                      <HBox.margin>
                         <Insets left="30.0" />
                      </HBox.margin>
@@ -45,7 +51,7 @@
                </VBox.margin>
                <children>
                   <Label text="Dátum:" />
-                  <DatePicker>
+                  <DatePicker fx:id="eventDate">
                      <HBox.margin>
                         <Insets left="30.0" />
                      </HBox.margin>
@@ -58,11 +64,21 @@
                </VBox.margin>
                <children>
                   <Label text="Helyszín:" />
-                  <ComboBox prefWidth="150.0">
+                  <TextField fx:id="eventLocation">
                      <HBox.margin>
-                        <Insets left="30.0" />
+                        <Insets left="20.0" />
                      </HBox.margin>
-                  </ComboBox>
+                  </TextField>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="46.0" prefWidth="600.0">
+               <children>
+                  <Label text="Ár:" />
+                  <TextField fx:id="eventPrice">
+                     <HBox.margin>
+                        <Insets left="20.0" />
+                     </HBox.margin>
+                  </TextField>
                </children>
             </HBox>
             <HBox alignment="CENTER" prefHeight="44.0" prefWidth="600.0">
@@ -70,7 +86,7 @@
                   <Insets top="20.0" />
                </VBox.margin>
                <children>
-                  <Button mnemonicParsing="false" text="Mentés" />
+                  <Button mnemonicParsing="false" onAction="#eventModify" text="Mentés" />
                </children>
             </HBox>
          </children></VBox>

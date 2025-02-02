@@ -2,10 +2,10 @@
 -- version 5.2.1
 -- https://www.phpmyadmin.net/
 --
--- Host: 127.0.0.1
--- Generation Time: Feb 02, 2025 at 09:18 AM
--- Server version: 10.4.32-MariaDB
--- PHP Version: 8.2.12
+-- Gép: 127.0.0.1
+-- Létrehozás ideje: 2025. Feb 02. 20:06
+-- Kiszolgáló verziója: 10.4.32-MariaDB
+-- PHP verzió: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -18,13 +18,13 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `turisztika`
+-- Adatbázis: `turisztika`
 --
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `esemeny`
+-- Tábla szerkezet ehhez a táblához `esemeny`
 --
 
 CREATE TABLE `esemeny` (
@@ -32,14 +32,13 @@ CREATE TABLE `esemeny` (
   `esemeny_helyszin` varchar(35) NOT NULL,
   `esemeny_datum` date NOT NULL,
   `esemeny_tema` varchar(35) NOT NULL,
-  `esemeny_ar` smallint(5) UNSIGNED NOT NULL,
-  `latogato_id` mediumint(8) UNSIGNED NOT NULL
+  `esemeny_ar` smallint(5) UNSIGNED NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_hungarian_ci;
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `jegytipus`
+-- Tábla szerkezet ehhez a táblához `jegytipus`
 --
 
 CREATE TABLE `jegytipus` (
@@ -49,19 +48,19 @@ CREATE TABLE `jegytipus` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_hungarian_ci;
 
 --
--- Dumping data for table `jegytipus`
+-- A tábla adatainak kiíratása `jegytipus`
 --
 
 INSERT INTO `jegytipus` (`jegytipus_id`, `jegytipus_megnevezes`, `jegytipus_szorzo`) VALUES
-(1, 'Gyermek/Nyugdijas', 0),
+(1, 'GyermekVagyNyugdijas', 0),
 (2, 'Diak', 0.5),
 (3, 'Felnott', 1),
-(4, 'Csoportos(4)', 3.8);
+(4, 'Csoportos', 3.8);
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `latogato`
+-- Tábla szerkezet ehhez a táblához `latogato`
 --
 
 CREATE TABLE `latogato` (
@@ -69,70 +68,66 @@ CREATE TABLE `latogato` (
   `latogato_nev` varchar(35) NOT NULL,
   `latogato_nemzetiseg` varchar(35) NOT NULL,
   `latogato_datum` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp(),
-  `jegytipus_id` tinyint(3) UNSIGNED NOT NULL
+  `esemeny_id` smallint(5) UNSIGNED NOT NULL,
+  `jegytipus_id` tinyint(4) UNSIGNED NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_hungarian_ci;
 
 --
--- Indexes for dumped tables
+-- Indexek a kiírt táblákhoz
 --
 
 --
--- Indexes for table `esemeny`
+-- A tábla indexei `esemeny`
 --
 ALTER TABLE `esemeny`
-  ADD PRIMARY KEY (`esemeny_id`),
-  ADD UNIQUE KEY `esemeny_resztvevok` (`latogato_id`);
+  ADD PRIMARY KEY (`esemeny_id`);
 
 --
--- Indexes for table `jegytipus`
+-- A tábla indexei `jegytipus`
 --
 ALTER TABLE `jegytipus`
   ADD PRIMARY KEY (`jegytipus_id`);
 
 --
--- Indexes for table `latogato`
+-- A tábla indexei `latogato`
 --
 ALTER TABLE `latogato`
   ADD PRIMARY KEY (`latogato_id`),
-  ADD UNIQUE KEY `latogato_jegyId` (`jegytipus_id`);
+  ADD KEY `esemeny_id` (`esemeny_id`,`jegytipus_id`),
+  ADD KEY `jegytipus_id` (`jegytipus_id`);
 
 --
--- AUTO_INCREMENT for dumped tables
+-- A kiírt táblák AUTO_INCREMENT értéke
 --
 
 --
--- AUTO_INCREMENT for table `esemeny`
+-- AUTO_INCREMENT a táblához `esemeny`
 --
 ALTER TABLE `esemeny`
-  MODIFY `esemeny_id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `esemeny_id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
--- AUTO_INCREMENT for table `jegytipus`
+-- AUTO_INCREMENT a táblához `jegytipus`
 --
 ALTER TABLE `jegytipus`
   MODIFY `jegytipus_id` tinyint(4) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
--- AUTO_INCREMENT for table `latogato`
+-- AUTO_INCREMENT a táblához `latogato`
 --
 ALTER TABLE `latogato`
-  MODIFY `latogato_id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
+  MODIFY `latogato_id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 
 --
--- Constraints for dumped tables
+-- Megkötések a kiírt táblákhoz
 --
 
 --
--- Constraints for table `esemeny`
---
-ALTER TABLE `esemeny`
-  ADD CONSTRAINT `esemeny_ibfk_1` FOREIGN KEY (`latogato_id`) REFERENCES `latogato` (`latogato_id`) ON DELETE CASCADE ON UPDATE CASCADE;
-
---
--- Constraints for table `latogato`
+-- Megkötések a táblához `latogato`
 --
 ALTER TABLE `latogato`
-  ADD CONSTRAINT `latogato_ibfk_1` FOREIGN KEY (`jegytipus_id`) REFERENCES `jegytipus` (`jegytipus_id`) ON DELETE CASCADE ON UPDATE CASCADE;
+  ADD CONSTRAINT `latogato_ibfk_1` FOREIGN KEY (`esemeny_id`) REFERENCES `esemeny` (`esemeny_id`) ON DELETE CASCADE ON UPDATE CASCADE,
+  ADD CONSTRAINT `latogato_ibfk_2` FOREIGN KEY (`jegytipus_id`) REFERENCES `jegytipus` (`jegytipus_id`) ON DELETE CASCADE ON UPDATE CASCADE;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
